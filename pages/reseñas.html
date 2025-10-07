@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reseñas — LookTown</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav">
+          <a class="logo" href="/index.html">LookTown</a>
+          <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+          <label for="nav-toggle" class="nav-hamburger">☰</label>
+          <ul class="nav-list">
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="nosotros.html">Sobre nosotros</a></li>
+            <li><a href="reseñas.html">Reseñas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+
+    <main class="container reviews-page">
+      <h1>Reseñas de comensales</h1>
+      <p class="lead">
+        Comentarios reales de clientes que han visitado LookTown. Agradecemos el
+        feedback honesto.
+      </p>
+
+      <article class="review card">
+        <h3>Marcos L. — 02 Sep 2025</h3>
+        <p>
+          "Cena impecable: sabores armoniosos y atención profesional.
+          Imprescindible para ocasiones especiales."
+        </p>
+      </article>
+
+      <article class="review card">
+        <h3>Sofía P. — 10 Ago 2025</h3>
+        <p>
+          "Decoración elegante, platos con personalidad y porciones justas.
+          Buena selección de vinos."
+        </p>
+      </article>
+
+      <article class="review card">
+        <h3>Diego R. — 28 Jul 2025</h3>
+        <p>
+          "Excelente experiencia gastronómica, el postre de chocolate fue el
+          broche de oro. Volveremos con amigos."
+        </p>
+      </article>
+
+      <!-- Seccion reseña form -->
+
+      <section style="margin-top: 1rem" class="card form-card">
+        <h3>Dejá tu reseña</h3>
+        <form method="post" action="#" aria-label="Formulario de reseña">
+          <label for="rname">Nombre</label>
+          <input
+            id="rname"
+            name="rname"
+            class="input"
+            placeholder="Tu nombre"
+          />
+
+          <label for="remail">Email (opcional)</label>
+          <input
+            id="remail"
+            name="remail"
+            class="input"
+            placeholder="tu@ejemplo.com"
+            type="email"
+          />
+
+          <label for="rdate">Fecha de visita</label>
+          <input id="rdate" name="rdate" class="input" type="date" />
+
+          <label for="rtext">Tu reseña</label>
+          <textarea
+            id="rtext"
+            name="rtext"
+            rows="4"
+            class="input"
+            placeholder="Cuéntanos tu experiencia..."
+          ></textarea>
+
+          <button class="btn" type="button">Enviar reseña</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© LookTown — Todos los derechos reservados</p>
+        <p>Horario: Mar — Dom, 19:00 — 00:00</p>
+      </div>
+    </footer>
+  </body>
+</html>

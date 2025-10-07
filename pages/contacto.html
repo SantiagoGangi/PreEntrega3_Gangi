@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto / Reservas — LookTown</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav">
+          <a class="logo" href="/index.html">LookTown</a>
+          <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+          <label for="nav-toggle" class="nav-hamburger">☰</label>
+          <ul class="nav-list">
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="nosotros.html">Sobre nosotros</a></li>
+            <li><a href="reseñas.html">Reseñas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+
+    <main class="container contact-page">
+      <h1>Contacto y Reservas</h1>
+
+      <section class="contact-info grid-two">
+        <div class="card">
+          <h3>Datos</h3>
+          <p><strong>Dirección:</strong> Av. Estrella 123, Ciudad</p>
+          <p><strong>Teléfono:</strong> +54 11 5555 1234</p>
+          <p><strong>Email:</strong> reservas@looktown.com</p>
+        </div>
+
+        <div class="card">
+          <h3>Horario</h3>
+          <p>Lunes: Cerrado</p>
+          <p>Martes a Domingo: 19:00 — 00:00</p>
+          <p>Eventos privados y menús personalizados con reserva previa.</p>
+        </div>
+      </section>
+
+      <section class="location card">
+        <h3>Cómo llegar</h3>
+        <p>
+          Estamos en la zona gastronómica, con acceso por transporte público y
+          estacionamiento con valet disponible.
+        </p>
+      </section>
+
+      <!-- Formulario de reserva -->
+
+      <section class="card form-card">
+        <h3>Formulario de reserva</h3>
+        <form method="post" action="#" aria-label="Formulario de reserva">
+          <label for="name">Nombre completo</label>
+          <input id="name" name="name" class="input" placeholder="Tu nombre" />
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            class="input"
+            placeholder="tu@ejemplo.com"
+            type="email"
+          />
+
+          <label for="phone">Teléfono</label>
+          <input
+            id="phone"
+            name="phone"
+            class="input"
+            placeholder="+54 9 11 ..."
+          />
+
+          <label for="date">Fecha preferida</label>
+          <input
+            id="date"
+            name="date"
+            class="input"
+            placeholder="YYYY-MM-DD"
+            type="date"
+          />
+
+          <label for="time">Hora preferida</label>
+          <input
+            id="time"
+            name="time"
+            class="input"
+            placeholder="19:30"
+            type="time"
+          />
+
+          <label for="guests">Cantidad de invitados</label>
+          <select id="guests" name="guests" class="input">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5+</option>
+          </select>
+
+          <label for="message">Comentarios / requerimientos</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            class="input"
+            placeholder="Alergias, celebraciones, peticiones especiales..."
+          ></textarea>
+
+          <button class="btn" type="button">Enviar reserva</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© LookTown — Todos los derechos reservados</p>
+        <p>Horario: Mar — Dom, 19:00 — 00:00</p>
+      </div>
+    </footer>
+  </body>
+</html>
